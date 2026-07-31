@@ -1,0 +1,11 @@
+# RiPiiEAW
+
+.ripii-output/
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+*.log
