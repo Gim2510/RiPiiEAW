@@ -63,7 +63,7 @@ RiPiiEAW is a complete privacy-first workflow for analyzing sensitive documents 
 
 ```powershell
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/RiPiiEAW.git
+git clone https://github.com/Gim2510/RiPiiEAW.git
 cd RiPiiEAW
 
 # Run setup script
@@ -74,7 +74,7 @@ cd RiPiiEAW
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/RiPiiEAW.git
+git clone https://github.com/Gim2510/RiPiiEAW.git
 cd RiPiiEAW
 
 # Run setup script
@@ -261,12 +261,12 @@ If you use RiPiiEAW in your research, please cite:
   title = {RiPiiEAW: Privacy-First Document Analysis Workflow},
   author = {Your Name},
   year = {2026},
-  url = {https://github.com/YOUR_USERNAME/RiPiiEAW}
+  url = {https://github.com/Gim2510/RiPiiEAW}
 }
 ```
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/RiPiiEAW/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/YOUR_USERNAME/RiPiiEAW/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Gim2510/RiPiiEAW/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Gim2510/RiPiiEAW/discussions)
 - **rizzo-pii**: [Original Project](https://github.com/Rizzo-AI-Academy/rizzo-pii)
